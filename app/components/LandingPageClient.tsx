@@ -308,25 +308,26 @@ export function LandingPageClient({
       <div className="mx-auto max-w-6xl px-6 py-8 md:px-8 lg:px-10">
 
         {/* ── Hero ───────────────────────────────────────────────────────────── */}
-        <Section id="overview" className="flex flex-col justify-center pt-20 pb-10 md:pt-28 md:pb-14">
-          <div className="relative flex min-h-[520px] items-center overflow-hidden px-2 py-10 md:min-h-[620px] md:px-4 md:py-14">
-            <div className="pointer-events-none absolute inset-x-[-22%] -top-28 bottom-[-7rem] z-0 opacity-95">
-              <PixelBlast
-                variant="circle"
-                color="#b91c1c"
-                pixelSize={3.6}
-                patternScale={1.65}
-                patternDensity={1.05}
-                antialias={false}
-                liquid={false}
-                enableRipples={false}
-                noiseAmount={0}
-                speed={0.42}
-                edgeFade={0.18}
-                autoPauseOffscreen
-                transparent
-              />
-            </div>
+        <Section id="overview" className="relative flex flex-col justify-center pt-20 pb-10 md:pt-28 md:pb-14">
+          {/* Full-bleed background: breaks out of the max-w container to the viewport edges */}
+          <div className="pointer-events-none absolute -top-32 bottom-0 left-1/2 z-0 w-screen -translate-x-1/2 opacity-95 [mask-image:linear-gradient(to_bottom,black_75%,transparent)]">
+            <PixelBlast
+              variant="circle"
+              color="#b91c1c"
+              pixelSize={3.6}
+              patternScale={1.65}
+              patternDensity={1.05}
+              antialias={false}
+              liquid={false}
+              enableRipples={false}
+              noiseAmount={0}
+              speed={0.42}
+              edgeFade={0}
+              autoPauseOffscreen
+              transparent
+            />
+          </div>
+          <div className="relative flex min-h-[520px] items-center px-2 py-10 md:min-h-[620px] md:px-4 md:py-14">
             <div className="relative z-10 mx-auto max-w-4xl text-center">
               <h1 className="font-bold leading-[1.04] text-[clamp(2.25rem,5.9vw,5.35rem)]">
                 {heroHeadlineLead}<br />
