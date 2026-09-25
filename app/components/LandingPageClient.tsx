@@ -375,6 +375,34 @@ export function LandingPageClient({
 
         <Separator />
 
+        {/* ── Explainer video ────────────────────────────────────────────────── */}
+        <Section id="video" className="mt-14 md:mt-20">
+          <div className="text-center">
+            <span className="inline-flex items-center rounded-full border border-primary/40 bg-primary/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-primary">
+              {t("video.badge")}
+            </span>
+            <h2 className="mx-auto mt-4 max-w-4xl text-3xl font-bold md:text-5xl">
+              <AnimatedWords text={t("video.title")} />
+            </h2>
+            <p className="mx-auto mt-5 max-w-3xl text-base leading-relaxed text-white/62 md:text-lg">
+              {t("video.body")}
+            </p>
+          </div>
+          <div className="glass-card mx-auto mt-10 max-w-5xl overflow-hidden p-1.5 md:p-2">
+            <video
+              className="block aspect-video w-full rounded-[1.1rem] bg-black"
+              src="/hooktap-explainer.mp4"
+              poster="/hooktap-explainer-poster.jpg"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label={t("video.title")}
+            />
+          </div>
+        </Section>
+
+        <Separator />
+
         {/* ── Social proof ───────────────────────────────────────────────────── */}
         <Section className="mt-14 md:mt-20">
           <div className="relative overflow-hidden rounded-[2rem] px-6 py-10 text-center md:px-10 md:py-14">

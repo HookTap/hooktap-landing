@@ -27,8 +27,8 @@
   },
   "video": {
     "badge": "Showcase",
-    "title": "HookTap in 60 Seconds",
-    "body": "Learn how HookTap accelerates your workflow. In this short video, we show you how to set up your first webhook URL and receive push notifications in real time."
+    "title": "HookTap in 25 Seconds",
+    "body": "From a single curl request to a push notification on your iPhone – plus Live Activities, widgets and webhook sharing. See HookTap in action."
   },
   "problem": {
     "badge": "Problem",
