@@ -19,7 +19,7 @@
   "hero": {
     "badge": "HookTap: Realtime iOS Webhooks",
     "headline": "Your iPhone as a Webhook Receiver. In Real Time.",
-    "sub": "Your iPhone as a webhook receiver. Send an HTTP POST to your URL and get an instant push notification.",
+    "sub": "Send an HTTP POST to your personal URL and get an instant push notification. No server, no account.",
     "hosting": "EU-hosted · Berlin, Germany",
     "curlExample": "curl -X POST https://hooks.hooktap.me/webhook/YOUR_ID -H \"Content-Type: application/json\" -d '{\"type\":\"build\",\"title\":\"CI succeeded\",\"body\":\"Staging deploy is live\"}'",
     "ctaPrimary": "Get the App Free",
@@ -33,7 +33,8 @@
       "No account",
       "Hosted in Germany",
       "iPhone, Mac & Windows"
-    ]
+    ],
+    "ctaDocs": "Documentation"
   },
   "video": {
     "badge": "Showcase",

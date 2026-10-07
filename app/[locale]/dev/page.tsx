@@ -6,50 +6,10 @@ import Image from "next/image";
 import { useTranslations, useLocale } from "next-intl";
 import { ArrowLeft, Copy, Check } from "lucide-react";
 import { LanguageSwitcher } from "@/app/components/LanguageSwitcher";
+import { CURL, JS, PYTHON, GITHUB } from "@/app/lib/codeExamples";
 
 const fadeUp = { hidden: { opacity: 0, y: 18 }, show: { opacity: 1, y: 0 } };
 const vp = { once: true, amount: 0.15 };
-
-// ── Code examples (locale-independent) ──────────────────────────────────────
-const CURL = `curl -X POST https://hooks.hooktap.me/webhook/YOUR_ID \\
-  -H "Content-Type: application/json" \\
-  -d '{
-    "type":  "build",
-    "title": "CI succeeded",
-    "body":  "Staging deploy is live"
-  }'`;
-
-const JS = `await fetch("https://hooks.hooktap.me/webhook/YOUR_ID", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({
-    type:  "build",
-    title: "CI succeeded",
-    body:  "Staging deploy is live",
-  }),
-});`;
-
-const PYTHON = `import httpx  # or: import requests
-
-httpx.post(
-    "https://hooks.hooktap.me/webhook/YOUR_ID",
-    json={
-        "type":  "push",
-        "title": "CI succeeded",
-        "body":  "Staging deploy is live",
-    },
-)`;
-
-const GITHUB = `# .github/workflows/notify.yml
-- name: Notify via HookTap
-  run: |
-    curl -X POST https://hooks.hooktap.me/webhook/\${{ secrets.HOOKTAP_ID }} \\
-      -H "Content-Type: application/json" \\
-      -d '{
-        "type":  "push",
-        "title": "Deploy complete",
-        "body":  "Branch: \${{ github.ref_name }}"
-      }'`;
 
 const CODE: Record<string, string> = {
   curl: CURL,

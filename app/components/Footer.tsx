@@ -42,7 +42,7 @@ export function Footer() {
 
   return (
     <footer className="bg-[#050505] py-20">
-      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Logo & Info */}
           <div className="flex flex-col items-start gap-4 lg:col-span-3">

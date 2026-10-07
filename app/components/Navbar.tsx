@@ -47,7 +47,7 @@ export function Navbar() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5 }}
-          className="navbar mx-auto min-h-16 max-w-[1320px] px-5 sm:px-8 lg:px-10"
+          className="navbar mx-auto min-h-16 max-w-[1200px] px-5 sm:px-8 lg:px-10"
         >
           <div className="navbar-start">
             <Link

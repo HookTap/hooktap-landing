@@ -101,31 +101,6 @@ h3 {
     opacity 0.2s;
 }
 
-/* Infinite marquee scroll */
-@keyframes marquee {
-  from { transform: translateX(0); }
-  to   { transform: translateX(-50%); }
-}
-
-.marquee-track {
-  display: flex;
-  width: max-content;
-  animation: marquee 30s linear infinite;
-}
-
-.marquee-track:hover {
-  animation-play-state: paused;
-}
-
-.marquee-track--slow {
-  animation-duration: 45s;
-}
-
-.marquee-mask {
-  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
-  mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
-}
-
 .glass-card {
   background: linear-gradient(180deg, rgba(20, 20, 22, 0.85) 0%, rgba(10, 10, 11, 0.88) 100%);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -166,17 +141,6 @@ section[id] {
     scroll-behavior: auto;
   }
 
-  .marquee-track {
-    animation: none;
-  }
-
-  .ticker {
-    overflow-x: auto;
-  }
-
-  .marquee-mask {
-    overflow-x: auto;
-  }
 }
 
 .card,
@@ -218,31 +182,31 @@ section[id] {
 
 /*
   Type scale: exactly three headline sizes, used everywhere.
-  Chillax has a tall x-height, so leading stays tight.
+  Dev-tool register: semibold, moderate sizes, tight but readable leading.
 */
 .t-hero,
 .t-section,
 .t-card {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 600;
   color: #fff;
   text-wrap: balance;
 }
 
 .t-hero {
-  font-size: clamp(3.25rem, 7.2vw, 7rem);
-  line-height: 0.92;
-  letter-spacing: -0.045em;
-}
-
-.t-section {
-  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
-  line-height: 0.98;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.06;
   letter-spacing: -0.035em;
 }
 
-.t-card {
-  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
-  line-height: 1;
+.t-section {
+  font-size: clamp(1.875rem, 3vw, 2.75rem);
+  line-height: 1.08;
   letter-spacing: -0.03em;
+}
+
+.t-card {
+  font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
