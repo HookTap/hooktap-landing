@@ -21,6 +21,23 @@
   --color-primary-content: #fff3f2;
 }
 
+/*
+  Brand red tokens.
+  --red: accent for text/icons on dark (5.3:1 on #050505).
+  --red-deep: surface red for slabs and filled buttons that carry white text (6.5:1).
+  Radius system: slabs/cards 2rem, inner tiles 1rem, every interactive control is a full pill.
+*/
+:root {
+  --red: #ef4444;
+  --red-deep: #b91c1c;
+}
+
+/* Filled primary buttons use the deeper red so white labels pass WCAG AA */
+.btn-primary {
+  --btn-color: var(--red-deep);
+  --btn-fg: #fff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -68,13 +85,12 @@ h3 {
   font-weight: 650;
 }
 
+/* Accent emphasis stays in the display family; colour carries the emphasis */
 .hero-highlight {
   display: inline-block;
-  font-family: "Times New Roman", Times, serif;
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: 0;
-  color: #ef4444;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--color-primary);
 }
 
 .btn {
@@ -99,6 +115,15 @@ h3 {
 
 .marquee-track:hover {
   animation-play-state: paused;
+}
+
+.marquee-track--slow {
+  animation-duration: 45s;
+}
+
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 12%, black 88%, transparent 100%);
 }
 
 .glass-card {
@@ -126,6 +151,34 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Anchored sections land below the sticky navbar */
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .ticker {
+    overflow-x: auto;
+  }
+
+  .marquee-mask {
+    overflow-x: auto;
+  }
+}
+
 .card,
 .mockup-code,
 .collapse,
@@ -148,4 +201,48 @@ html {
 
 .neo-muted {
   color: rgba(255, 255, 255, 0.62);
+}
+
+/* FAQ: custom disclosure marker */
+.faq-item summary {
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+/*
+  Type scale: exactly three headline sizes, used everywhere.
+  Chillax has a tall x-height, so leading stays tight.
+*/
+.t-hero,
+.t-section,
+.t-card {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: #fff;
+  text-wrap: balance;
+}
+
+.t-hero {
+  font-size: clamp(3.25rem, 7.2vw, 7rem);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+
+.t-section {
+  font-size: clamp(2.25rem, 4.2vw, 3.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.t-card {
+  font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
 }

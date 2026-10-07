@@ -124,8 +124,9 @@ export default async function LocaleLayout({
   const messages = await getMessages({ locale });
 
   return (
-    <html lang={locale} data-theme="night">
+    <html lang={locale} data-theme="night" style={{ colorScheme: "dark" }}>
       <head>
+        <meta name="theme-color" content="#050505" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -147,6 +148,12 @@ export default async function LocaleLayout({
       </head>
       <body className="bg-base-100 text-base-content antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <a
+            href="#main"
+            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
+          >
+            {locale === "de" ? "Zum Inhalt springen" : "Skip to content"}
+          </a>
           <NewsBar />
           <Navbar />
           {children}

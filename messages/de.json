@@ -17,18 +17,28 @@
     "menu": "Menü"
   },
   "hero": {
-    "badge": "HookTap – Realtime iOS Webhooks",
+    "badge": "HookTap: Realtime iOS Webhooks",
     "headline": "Dein iPhone als Webhook-Empfänger. In Echtzeit.",
-    "sub": "Sende eine HTTP-POST-Anfrage an deine persönliche URL – HookTap leitet sie sofort als Push-Notification auf dein iPhone weiter. Kein Server. Kein Code. Keine Wartezeit.",
+    "sub": "Dein iPhone als Webhook-Empfänger. Sende einen HTTP-POST an deine URL und bekomme sofort eine Push-Benachrichtigung.",
     "hosting": "EU-hosted · Berlin, Germany",
     "curlExample": "curl -X POST https://hooks.hooktap.me/webhook/DEINE_ID -H \"Content-Type: application/json\" -d '{\"type\":\"build\",\"title\":\"CI erfolgreich\",\"body\":\"Staging-Deploy ist live\"}'",
-    "ctaPrimary": "Kostenlos starten – App laden",
-    "ctaSecondary": "Mehr erfahren"
+    "ctaPrimary": "App kostenlos laden",
+    "ctaSecondary": "Mehr erfahren",
+    "displayA": "Ein POST.",
+    "displayB": "Ein Push.",
+    "ticker": [
+      "In Echtzeit",
+      "Kein Server",
+      "Kein Code",
+      "Ohne Account",
+      "Hosting in Deutschland",
+      "iPhone, Mac & Windows"
+    ]
   },
   "video": {
     "badge": "Showcase",
     "title": "HookTap in 25 Sekunden",
-    "body": "Vom einzelnen curl-Request zur Push-Benachrichtigung auf deinem iPhone – plus Live Activities, Widgets und Webhook-Sharing. Sieh HookTap in Aktion."
+    "body": "Vom einzelnen curl-Request zur Push-Benachrichtigung auf deinem iPhone, plus Live Activities, Widgets und Webhook-Sharing. Sieh HookTap in Aktion."
   },
   "problem": {
     "badge": "Problem",
@@ -71,7 +81,7 @@
       },
       {
         "title": "Event-Feed",
-        "body": "Alle empfangenen Events chronologisch im Überblick – inklusive Payload, Zeitstempel und Lesestatus."
+        "body": "Alle empfangenen Events chronologisch im Überblick, inklusive Payload, Zeitstempel und Lesestatus."
       },
       {
         "title": "Payload-Vorschau",
@@ -91,24 +101,30 @@
       },
       {
         "title": "JSON Mapping",
-        "body": "Verbinde beliebige Dienste – mappe JSON-Felder von GitHub, Stripe, Vercel und mehr direkt auf deine Benachrichtigungen."
+        "body": "Verbinde beliebige Dienste. Mappe JSON-Felder von GitHub, Stripe, Vercel und mehr direkt auf deine Benachrichtigungen."
       },
       {
         "title": "Bis zu 10 Webhooks",
         "body": "Eigene Namen, Icons und Farben pro Webhook inklusive Filterung im Feed."
       }
+    ],
+    "images": [
+      "HookTap Push-Benachrichtigung auf dem iPhone-Sperrbildschirm",
+      "Event-Feed in der HookTap App",
+      "Webhook per Einladungscode teilen",
+      "Webhook mit Name, Farbe und Icon anpassen"
     ]
   },
   "why": {
     "badge": "Warum HookTap",
     "headline": "Das richtige Tool für den Job.",
-    "sub": "Andere Lösungen funktionieren – aber sie wurden nicht dafür gebaut.",
+    "sub": "Andere Lösungen funktionieren, aber sie wurden nicht dafür gebaut.",
     "alternatives": [
       {
         "title": "Discord / Telegram / Slack",
         "sub": "Messenger-Bots",
         "items": [
-          "Bot-Token, Webhooks, Einladungslinks – Overhead",
+          "Bot-Token, Webhooks, Einladungslinks: viel Overhead",
           "Kein nativer HTTP-POST-Endpunkt",
           "Alerts gehen im Chat-Verlauf unter",
           "Erfordert einen gemeinsamen Channel oder Account"
@@ -118,7 +134,7 @@
         "title": "Email-Alerts",
         "sub": "SMTP / SendGrid / Mailgun",
         "items": [
-          "Nicht Echtzeit – Verzögerungen sind normal",
+          "Nicht Echtzeit, Verzögerungen sind normal",
           "Notifications häufen sich an und werden übersehen",
           "Spam-Filter verschlucken kritische Alerts",
           "Zu viel Aufwand für ein simples Signal"
@@ -129,7 +145,7 @@
         "sub": "ntfy, Gotify, Apprise",
         "items": [
           "Erfordert einen eigenen Server",
-          "TLS, Auth, Firewall – dein Problem",
+          "TLS, Auth, Firewall: dein Problem",
           "Updates und Backups liegen bei dir",
           "Widerspricht dem Gedanken der Einfachheit"
         ]
@@ -150,14 +166,14 @@
       "items": [
         "Ein HTTP POST → iPhone-Push in Sekunden",
         "Kein Server, kein Bot, kein Account nötig",
-        "In unter 2 Minuten startklar – kostenlos",
-        "Privacy by Design – Hosting in Deutschland"
+        "In unter 2 Minuten startklar, kostenlos",
+        "Privacy by Design, Hosting in Deutschland"
       ]
     }
   },
   "useCases": {
     "badge": "Anwendungsfälle",
-    "headline": "Wer nutzt HookTap – und wofür?",
+    "headline": "Wer nutzt HookTap, und wofür?",
     "sub": "Definiere deine Signale und erhalte Benachrichtigungen genau dann, wenn etwas Wichtiges in deinen Workflows passiert.",
     "groups": [
       {
@@ -211,42 +227,42 @@
       "price": "0€",
       "period": "Kostenlos, für immer",
       "features": [
-        "✓ 1 persönliche Webhook-URL",
-        "✓ Push-Notifications in Echtzeit",
-        "✓ Bis zu 20 Events im Feed",
-        "✓ Payload-Vorschau",
-        "✕ Desktop-Apps (Mac & Windows)",
-        "✕ Home- & Sperrbildschirm-Widgets",
-        "✕ Live Activity & Dynamic Island",
-        "✕ JSON Mapping",
-        "✕ Mehrere Webhooks"
+        "+ 1 persönliche Webhook-URL",
+        "+ Push-Notifications in Echtzeit",
+        "+ Bis zu 20 Events im Feed",
+        "+ Payload-Vorschau",
+        "- Desktop-Apps (Mac & Windows)",
+        "- Home- & Sperrbildschirm-Widgets",
+        "- Live Activity & Dynamic Island",
+        "- JSON Mapping",
+        "- Mehrere Webhooks"
       ],
       "cta": "App Store Download"
     },
     "monthly": {
-      "label": "Pro – Monatlich",
+      "label": "Pro Monatlich",
       "price": "0,99€",
       "period": "pro Monat · jederzeit kündbar",
       "features": [
-        "✓ Alles aus Free",
-        "✓ 500 Events im Feed",
-        "✓ Desktop-Apps (Mac & Windows)",
-        "✓ Home- & Sperrbildschirm-Widgets",
-        "✓ Live Activity & Dynamic Island",
-        "✓ JSON Mapping",
-        "✓ Bis zu 10 Webhooks mit Icons & Farben"
+        "+ Alles aus Free",
+        "+ 500 Events im Feed",
+        "+ Desktop-Apps (Mac & Windows)",
+        "+ Home- & Sperrbildschirm-Widgets",
+        "+ Live Activity & Dynamic Island",
+        "+ JSON Mapping",
+        "+ Bis zu 10 Webhooks mit Icons & Farben"
       ],
       "cta": "Monatlich starten"
     },
     "lifetime": {
-      "label": "Pro – Lifetime",
+      "label": "Pro Lifetime",
       "price": "24,99€",
       "period": "einmalig · kein Abo",
       "features": [
-        "✓ Alles aus Pro",
-        "✓ Desktop-Apps (Mac & Windows)",
-        "✓ Einmaliger Kauf, nie wieder zahlen",
-        "✓ Alle künftigen Pro-Features inklusive"
+        "+ Alles aus Pro",
+        "+ Desktop-Apps (Mac & Windows)",
+        "+ Einmaliger Kauf, nie wieder zahlen",
+        "+ Alle künftigen Pro-Features inklusive"
       ],
       "cta": "Einmalig kaufen"
     },
@@ -265,8 +281,8 @@
         "a": "Nein. Bei Zapier, Make, n8n, GitHub und ähnlichen Tools reicht das Eintragen deiner HookTap-URL. Für cURL-Skripte hilft minimales Wissen."
       },
       {
-        "q": "Was bedeutet 'keine Registrierung'?",
-        "a": "Beim ersten Start wird automatisch ein anonymer Account erstellt. Du bekommst direkt deine persönliche URL – ohne E-Mail oder Passwort."
+        "q": "Was bedeutet „keine Registrierung“?",
+        "a": "Beim ersten Start wird automatisch ein anonymer Account erstellt. Du bekommst direkt deine persönliche URL, ohne E-Mail oder Passwort."
       },
       {
         "q": "Was passiert mit meinen Daten?",
@@ -282,7 +298,7 @@
       },
       {
         "q": "Kann ich einen Webhook mit meinem Team teilen?",
-        "a": "Ja. Im Webhooks-Tab nach rechts wischen und auf 'Teilen' tippen. Es wird ein 8-stelliger Einladungscode erstellt (15 Minuten gültig). Teile den Code mit einem Kollegen – er löst ihn über 'Code eingeben' im Webhooks-Tab ein und empfängt sofort Push-Benachrichtigungen für alle Events dieses Webhooks. Eigentümer können den Zugriff jederzeit widerrufen; Viewer können jederzeit austreten."
+        "a": "Ja. Im Webhooks-Tab nach rechts wischen und auf „Teilen“ tippen. Es wird ein 8-stelliger Einladungscode erstellt (15 Minuten gültig). Teile den Code mit einem Kollegen. Er löst ihn über „Code eingeben“ im Webhooks-Tab ein und empfängt sofort Push-Benachrichtigungen für alle Events dieses Webhooks. Eigentümer können den Zugriff jederzeit widerrufen; Viewer können jederzeit austreten."
       },
       {
         "q": "Warum ist EU-Hosting wichtig?",
@@ -297,7 +313,7 @@
   "cta": {
     "badge": "Loslegen",
     "headline": "Starte jetzt. Kostenlos.",
-    "sub": "Deine persönliche Webhook-URL wartet – in weniger als einer Minute einsatzbereit.",
+    "sub": "Deine persönliche Webhook-URL wartet. In weniger als einer Minute einsatzbereit.",
     "ios": "iOS App (App Store)",
     "mac": "Mac App (.dmg)",
     "windows": "Windows App (.exe)",
